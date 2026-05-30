@@ -1,0 +1,13 @@
+Ver001:
+Script này được viết bằng PowerShell để hỗ trợ người dùng quản lý và xử lý nhiều file HTML trong cùng một thư mục. Nó cho phép:
+- Xem trước thứ tự file theo thời gian chỉnh sửa.
+- Đổi tên file theo thứ tự thời gian với tiền tố số (0001_, 0002_, …).
+- Gom tất cả file HTML thành một file duy nhất.
+- Xóa tiền tố số khỏi tên file khi cần
+
+Ver002:
+- Giữ nguyên toàn bộ chức năng của Ver001.
+- Thêm mới:
+- Check-MissingChapters: nhập khoảng chương, script báo chương nào bị thiếu.
+- Reindex-ByChapter: reset lại LastWriteTime theo số chương → đảm bảo combine theo time đúng thứ tự.
+- Export-ToCSV: xuất danh sách file (LastWriteTime, Name) ra CSV để mở bằng Excel.
